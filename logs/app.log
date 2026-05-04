@@ -1,0 +1,84 @@
+2026-04-28 10:35:45,744 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-04-28 10:35:45,744 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-04-28 10:35:45,746 INFO After dropna: 5000 rows
+2026-04-28 10:35:45,753 INFO IQR outlier removal on 'price': removed 124 rows
+2026-04-28 10:35:45,759 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-04-28 10:35:45,762 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-04-28 10:35:45,782 INFO Feature engineering complete. Shape: (4843, 21)
+2026-04-28 10:35:45,812 INFO Training Ridge Regression...
+2026-04-28 10:35:45,856 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-04-28 10:35:45,856 INFO Training Random Forest...
+2026-04-28 10:35:49,969 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-04-28 10:35:49,970 INFO Training Gradient Boosting...
+2026-04-28 10:36:03,538 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-04-28 10:36:03,539 INFO Best model: Gradient Boosting
+2026-04-28 10:42:23,171 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-04-28 10:42:23,172 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-04-28 10:42:23,174 INFO After dropna: 5000 rows
+2026-04-28 10:42:23,182 INFO IQR outlier removal on 'price': removed 124 rows
+2026-04-28 10:42:23,188 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-04-28 10:42:23,190 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-04-28 10:42:23,211 INFO Feature engineering complete. Shape: (4843, 21)
+2026-04-28 10:42:23,245 INFO Training Ridge Regression...
+2026-04-28 10:42:23,292 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-04-28 10:42:23,293 INFO Training Random Forest...
+2026-04-28 10:42:28,223 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-04-28 10:42:28,223 INFO Training Gradient Boosting...
+2026-04-28 10:42:41,355 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-04-28 10:42:41,356 INFO Best model: Gradient Boosting
+2026-04-29 06:41:56,311 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\projects_in_internship\mejor_projects\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-04-29 06:41:56,312 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-04-29 06:41:56,314 INFO After dropna: 5000 rows
+2026-04-29 06:41:56,328 INFO IQR outlier removal on 'price': removed 124 rows
+2026-04-29 06:41:56,346 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-04-29 06:41:56,349 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-04-29 06:41:56,382 INFO Feature engineering complete. Shape: (4843, 21)
+2026-04-29 06:41:56,416 INFO Training Ridge Regression...
+2026-04-29 06:41:56,458 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-04-29 06:41:56,458 INFO Training Random Forest...
+2026-04-29 06:42:00,255 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-04-29 06:42:00,255 INFO Training Gradient Boosting...
+2026-04-29 06:42:12,657 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-04-29 06:42:12,658 INFO Best model: Gradient Boosting
+2026-04-29 10:46:26,184 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\projects_in_internship\mejor_projects\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-04-29 10:46:26,186 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-04-29 10:46:26,190 INFO After dropna: 5000 rows
+2026-04-29 10:46:26,204 INFO IQR outlier removal on 'price': removed 124 rows
+2026-04-29 10:46:26,224 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-04-29 10:46:26,229 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-04-29 10:46:26,272 INFO Feature engineering complete. Shape: (4843, 21)
+2026-04-29 10:46:26,330 INFO Training Ridge Regression...
+2026-04-29 10:46:26,398 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-04-29 10:46:26,398 INFO Training Random Forest...
+2026-04-29 10:46:32,210 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-04-29 10:46:32,210 INFO Training Gradient Boosting...
+2026-04-29 10:46:52,814 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-04-29 10:46:52,814 INFO Best model: Gradient Boosting
+2026-04-29 11:42:47,143 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\projects_in_internship\mejor_projects\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-04-29 11:42:47,144 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-04-29 11:42:47,147 INFO After dropna: 5000 rows
+2026-04-29 11:42:47,167 INFO IQR outlier removal on 'price': removed 124 rows
+2026-04-29 11:42:47,198 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-04-29 11:42:47,208 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-04-29 11:42:47,258 INFO Feature engineering complete. Shape: (4843, 21)
+2026-04-29 11:42:47,305 INFO Training Ridge Regression...
+2026-04-29 11:42:47,389 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-04-29 11:42:47,390 INFO Training Random Forest...
+2026-04-29 11:42:53,284 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-04-29 11:42:53,284 INFO Training Gradient Boosting...
+2026-04-29 11:43:13,411 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-04-29 11:43:13,411 INFO Best model: Gradient Boosting
+2026-05-03 15:00:14,793 INFO Loaded 5000 rows from C:\Users\user\OneDrive\Desktop\projects_in_internship\mejor_projects\cab_fare_ai_project\cab_fare_project\data\cab_rides.csv
+2026-05-03 15:00:14,794 INFO Columns: ['city', 'cab_type', 'distance_km', 'duration_min', 'surge_multiplier', 'weather', 'time_of_day', 'passenger_count', 'driver_rating', 'cancellation_rate', 'price']
+2026-05-03 15:00:14,801 INFO After dropna: 5000 rows
+2026-05-03 15:00:14,836 INFO IQR outlier removal on 'price': removed 124 rows
+2026-05-03 15:00:14,873 INFO IQR outlier removal on 'distance_km': removed 33 rows
+2026-05-03 15:00:14,878 INFO Preprocessing complete: 5000 \u2192 4843 rows
+2026-05-03 15:00:14,945 INFO Feature engineering complete. Shape: (4843, 21)
+2026-05-03 15:00:15,012 INFO Training Ridge Regression...
+2026-05-03 15:00:15,105 INFO   Ridge Regression: RMSE=60.19, MAE=40.22, R²=0.8830
+2026-05-03 15:00:15,105 INFO Training Random Forest...
+2026-05-03 15:00:21,769 INFO   Random Forest: RMSE=26.69, MAE=16.13, R²=0.9770
+2026-05-03 15:00:21,771 INFO Training Gradient Boosting...
+2026-05-03 15:00:43,657 INFO   Gradient Boosting: RMSE=18.08, MAE=12.17, R²=0.9894
+2026-05-03 15:00:43,657 INFO Best model: Gradient Boosting
